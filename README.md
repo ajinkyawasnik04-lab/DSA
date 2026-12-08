@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ajinkyawasnik04-lab/DSA/tree/master/0075-sort-colors) |
+| [0152-maximum-product-subarray](https://github.com/ajinkyawasnik04-lab/DSA/tree/master/0152-maximum-product-subarray) |
 | [0204-count-primes](https://github.com/ajinkyawasnik04-lab/DSA/tree/master/0204-count-primes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ajinkyawasnik04-lab/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/ajinkyawasnik04-lab/DSA/tree/master/1004-max-consecutive-ones-iii) |
@@ -67,4 +68,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ajinkyawasnik04-lab/DSA/tree/master/0075-sort-colors) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0152-maximum-product-subarray](https://github.com/ajinkyawasnik04-lab/DSA/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
